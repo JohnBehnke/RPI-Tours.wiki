@@ -1,14 +1,14 @@
-#Prerequisites 
+# Prerequisites 
 
-###I would highly recommend you have the following
+### I would highly recommend you have the following
 + Xcode (newest version)
 + [Cocoapods](https://cocoapods.org) 
 + Latest iOS Simulators
 + MapBox API Key (I can provide the one used in our project, but you can provide your own as long as it is assigned to a string called "mapBoxAPIKey"
 
-###You are also going to need access to a computer running OS X (which will probably be a Mac, but you already knew that)
+### You are also going to need access to a computer running OS X (which will probably be a Mac, but you already knew that)
 
-#Instructions
+# Instructions
 1. Run "pod install" in the directory containing the Podfile
 + This should install several 3rd Party tools such as Mapbox and CSwiftV
 2. Open the "RPI Tours.xcworkspace". If you open "RPI Tours.xcodeproj", the Pods won't work.
